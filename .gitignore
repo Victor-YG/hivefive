@@ -1,0 +1,25 @@
+# Simulation outputs
+obj_dir/
+sim_build/
+*.vcd
+*.fst
+results.xml
+__pycache__/
+.pytest_cache/
+
+# Software build outputs
+sw/**/build/
+*.o
+*.elf
+*.bin
+*.hex.tmp
+
+# Vivado
+fpga/**/build/
+*.jou
+*.log
+.Xil/
+*.cache/
+*.runs/
+*.hw/
+*.ip_user_files/

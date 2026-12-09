@@ -1,0 +1,4 @@
+# Keep LF line endings everywhere: files are edited on Windows but built in WSL2 (Linux).
+* text=auto eol=lf
+*.bit binary
+*.png binary
